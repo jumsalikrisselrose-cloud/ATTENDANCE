@@ -1,0 +1,5 @@
+C:/Users/jumsa/Documents/ATTENDANCE/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/ATTENDANCE.dir
+C:/Users/jumsa/Documents/ATTENDANCE/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/jumsa/Documents/ATTENDANCE/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/jumsa/Documents/ATTENDANCE/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/ATTENDANCE_autogen_timestamp_deps.dir
+C:/Users/jumsa/Documents/ATTENDANCE/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/ATTENDANCE_autogen.dir
